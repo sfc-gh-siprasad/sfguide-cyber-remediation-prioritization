@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Try Cyber Remediation Prioritization | sample data</title>
+<link rel="stylesheet" href="try.css">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <p class="brand">Remediation Prioritization</p>
+    <nav aria-label="Pages">
+      <button class="nav active" data-page="queue">Priority queue</button>
+      <button class="nav" data-page="finding">Finding detail</button>
+      <button class="nav" data-page="capacity">Capacity planner</button>
+    </nav>
+    <p class="note">Hosted example on synthetic data. No Snowflake account needed. Illustrative scoring, not production, security, or compliance advice. Not an official Snowflake product.</p>
+    <p class="note"><a href="../">About this example</a> · <a href="https://github.com/sfc-gh-siprasad/sfguide-cyber-remediation-prioritization">Code</a></p>
+  </aside>
+
+  <main>
+    <section id="queue" class="page" aria-labelledby="h-queue">
+      <h1 id="h-queue">Remediation priority queue</h1>
+      <p class="sub">As of <span data-asof></span> · open and in-progress findings, ranked by an explainable risk score <span class="badge">Sample data</span> <span class="badge warn" id="custom-badge" hidden>Custom weights applied</span></p>
+      <div class="kpis" id="kpis"></div>
+      <details class="card">
+        <summary><strong>Tune the scoring weights</strong></summary>
+        <p class="sub">Points added for each factor. The queue re-ranks as you change them. In Snowflake these live in the SCORING_WEIGHTS table.</p>
+        <div class="weights" id="weights"></div>
+        <button type="button" class="chip" id="reset">Reset to defaults</button>
+      </details>
+      <div class="filters">
+        <fieldset><legend>Severity</legend><span id="sev-filters"></span></fieldset>
+        <fieldset><legend>Service tier</legend><span id="tier-filters"></span></fieldset>
+        <label class="toggle"><input type="checkbox" id="ext-only"> Internet-facing only</label>
+      </div>
+      <div class="card"><h2>Ranked queue</h2><div class="scroll tall"><table id="queue-table"></table></div>
+        <p class="sub" id="queue-note"></p></div>
+      <div class="card"><h2>Where the risk sits</h2><div id="chart-services" class="chart"></div></div>
+    </section>
+
+    <section id="finding" class="page" hidden aria-labelledby="h-finding">
+      <h1 id="h-finding">Finding detail</h1>
+      <label class="pick">Finding <select id="finding-pick"></select></label>
+      <div class="kpis" id="finding-kpis"></div>
+      <div class="grid">
+        <div class="card"><h2>Why it ranks here</h2><div id="chart-parts" class="chart"></div>
+          <p class="sub">Each bar is one factor of the score. Change the weights on the Priority queue page.</p></div>
+        <div class="card"><h2>Context</h2><table id="finding-context"></table></div>
+      </div>
+      <div class="card"><h2>Recommended next action</h2>
+        <span class="badge warn">Sample AI response</span>
+        <p id="finding-action"></p>
+        <p class="sub">In your Snowflake account, Cortex AI_COMPLETE writes this for the top of the queue.</p></div>
+    </section>
+
+    <section id="capacity" class="page" hidden aria-labelledby="h-capacity">
+      <h1 id="h-capacity">Capacity planner</h1>
+      <p class="sub">What one week of remediation hours clears, depending on how the queue is ordered. Plans take findings in order and skip any that would exceed the hours left.</p>
+      <label class="pick">Remediation hours available this week: <strong id="hours-label"></strong>
+        <input type="range" id="hours" min="8" max="320" step="8" value="80"></label>
+      <div class="kpis three" id="cap-kpis"></div>
+      <div class="card"><h2>Side by side</h2><div class="scroll"><table id="cap-table"></table></div><p class="sub" id="cap-note"></p></div>
+      <div class="card"><h2>How to read this</h2>
+        <ul>
+          <li><strong>Severity only</strong> is a common default: fix Criticals first, then Highs.</li>
+          <li><strong>Risk score</strong> follows the ranked queue, so it clears the riskiest findings first, including known-exploited and internet-facing ones.</li>
+          <li><strong>Risk per hour</strong> favours quick fixes with high scores, so it removes the most points per hour but may leave large, high-risk fixes for later.</li>
+        </ul>
+        <p>Which ordering fits depends on your policy; many teams fix known-exploited findings first and fill the remaining hours by risk per hour.</p></div>
+      <div class="filters"><fieldset><legend>Show the plan for</legend><span id="plan-pick"></span></fieldset></div>
+      <div class="card"><h2 id="plan-title"></h2><div class="scroll"><table id="plan-table"></table></div></div>
+    </section>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="score.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,219 @@
+asset_id,asset_name,asset_type,environment,internet_facing,service_id,criticality
+A0001,virtual-0001,Virtual Machine,Production,FALSE,S001,4
+A0002,database-0002,Database,Production,FALSE,S001,5
+A0003,storage-0003,Storage Bucket,Production,FALSE,S001,5
+A0004,load-0004,Load Balancer,Production,TRUE,S001,5
+A0005,load-0005,Load Balancer,Production,FALSE,S001,4
+A0006,database-0006,Database,Production,FALSE,S001,5
+A0007,api-0007,API Endpoint,Staging,TRUE,S001,5
+A0008,virtual-0008,Virtual Machine,Production,FALSE,S001,5
+A0009,load-0009,Load Balancer,Staging,TRUE,S001,5
+A0010,api-0010,API Endpoint,Production,FALSE,S002,5
+A0011,virtual-0011,Virtual Machine,Production,TRUE,S002,5
+A0012,storage-0012,Storage Bucket,Staging,FALSE,S002,5
+A0013,virtual-0013,Virtual Machine,Production,FALSE,S002,5
+A0014,database-0014,Database,Staging,FALSE,S002,5
+A0015,database-0015,Database,Production,FALSE,S002,5
+A0016,container-0016,Container Image,Production,FALSE,S002,5
+A0017,load-0017,Load Balancer,Production,TRUE,S002,5
+A0018,container-0018,Container Image,Staging,FALSE,S002,4
+A0019,database-0019,Database,Staging,FALSE,S003,5
+A0020,api-0020,API Endpoint,Staging,TRUE,S003,5
+A0021,load-0021,Load Balancer,Production,TRUE,S003,4
+A0022,load-0022,Load Balancer,Production,TRUE,S003,5
+A0023,api-0023,API Endpoint,Production,TRUE,S003,5
+A0024,load-0024,Load Balancer,Production,FALSE,S003,5
+A0025,api-0025,API Endpoint,Production,FALSE,S003,5
+A0026,virtual-0026,Virtual Machine,Staging,FALSE,S003,5
+A0027,load-0027,Load Balancer,Production,TRUE,S004,3
+A0028,load-0028,Load Balancer,Production,TRUE,S004,4
+A0029,api-0029,API Endpoint,Production,FALSE,S004,4
+A0030,api-0030,API Endpoint,Production,FALSE,S004,5
+A0031,virtual-0031,Virtual Machine,Staging,FALSE,S004,4
+A0032,virtual-0032,Virtual Machine,Staging,FALSE,S004,4
+A0033,database-0033,Database,Staging,FALSE,S005,4
+A0034,container-0034,Container Image,Production,FALSE,S005,4
+A0035,database-0035,Database,Production,FALSE,S005,5
+A0036,storage-0036,Storage Bucket,Production,FALSE,S005,4
+A0037,database-0037,Database,Production,FALSE,S005,4
+A0038,storage-0038,Storage Bucket,Production,FALSE,S005,5
+A0039,container-0039,Container Image,Production,FALSE,S005,5
+A0040,database-0040,Database,Production,TRUE,S005,4
+A0041,storage-0041,Storage Bucket,Production,FALSE,S005,3
+A0042,api-0042,API Endpoint,Staging,FALSE,S005,4
+A0043,container-0043,Container Image,Staging,FALSE,S006,5
+A0044,database-0044,Database,Staging,TRUE,S006,5
+A0045,storage-0045,Storage Bucket,Production,FALSE,S006,4
+A0046,container-0046,Container Image,Production,FALSE,S006,5
+A0047,database-0047,Database,Production,FALSE,S006,5
+A0048,load-0048,Load Balancer,Production,TRUE,S006,4
+A0049,virtual-0049,Virtual Machine,Staging,FALSE,S006,5
+A0050,database-0050,Database,Production,FALSE,S006,5
+A0051,api-0051,API Endpoint,Production,TRUE,S006,5
+A0052,container-0052,Container Image,Production,FALSE,S006,5
+A0053,container-0053,Container Image,Production,FALSE,S006,5
+A0054,storage-0054,Storage Bucket,Production,FALSE,S006,5
+A0055,api-0055,API Endpoint,Production,TRUE,S006,5
+A0056,database-0056,Database,Staging,FALSE,S007,5
+A0057,database-0057,Database,Production,FALSE,S007,5
+A0058,container-0058,Container Image,Production,FALSE,S007,5
+A0059,container-0059,Container Image,Production,FALSE,S007,5
+A0060,container-0060,Container Image,Production,FALSE,S007,5
+A0061,load-0061,Load Balancer,Production,FALSE,S007,4
+A0062,load-0062,Load Balancer,Production,TRUE,S007,5
+A0063,virtual-0063,Virtual Machine,Production,FALSE,S007,5
+A0064,api-0064,API Endpoint,Production,TRUE,S007,5
+A0065,database-0065,Database,Production,FALSE,S007,5
+A0066,virtual-0066,Virtual Machine,Production,FALSE,S007,5
+A0067,load-0067,Load Balancer,Production,FALSE,S008,3
+A0068,database-0068,Database,Production,FALSE,S008,5
+A0069,container-0069,Container Image,Production,FALSE,S008,3
+A0070,api-0070,API Endpoint,Production,FALSE,S008,5
+A0071,storage-0071,Storage Bucket,Production,TRUE,S008,4
+A0072,api-0072,API Endpoint,Production,TRUE,S008,4
+A0073,virtual-0073,Virtual Machine,Production,FALSE,S009,5
+A0074,api-0074,API Endpoint,Production,TRUE,S009,5
+A0075,api-0075,API Endpoint,Production,TRUE,S009,5
+A0076,load-0076,Load Balancer,Production,TRUE,S009,4
+A0077,database-0077,Database,Production,FALSE,S009,5
+A0078,container-0078,Container Image,Production,FALSE,S009,4
+A0079,virtual-0079,Virtual Machine,Production,FALSE,S009,4
+A0080,api-0080,API Endpoint,Production,TRUE,S009,5
+A0081,storage-0081,Storage Bucket,Production,FALSE,S010,4
+A0082,container-0082,Container Image,Staging,FALSE,S010,4
+A0083,database-0083,Database,Production,FALSE,S010,2
+A0084,virtual-0084,Virtual Machine,Staging,FALSE,S010,3
+A0085,virtual-0085,Virtual Machine,Production,FALSE,S010,3
+A0086,load-0086,Load Balancer,Staging,FALSE,S010,2
+A0087,database-0087,Database,Production,FALSE,S010,2
+A0088,load-0088,Load Balancer,Production,FALSE,S010,2
+A0089,api-0089,API Endpoint,Production,TRUE,S010,4
+A0090,api-0090,API Endpoint,Production,TRUE,S010,4
+A0091,container-0091,Container Image,Production,FALSE,S011,5
+A0092,container-0092,Container Image,Production,FALSE,S011,4
+A0093,database-0093,Database,Production,FALSE,S011,4
+A0094,virtual-0094,Virtual Machine,Staging,FALSE,S011,4
+A0095,database-0095,Database,Production,FALSE,S011,4
+A0096,database-0096,Database,Production,FALSE,S011,5
+A0097,virtual-0097,Virtual Machine,Staging,FALSE,S011,5
+A0098,virtual-0098,Virtual Machine,Production,FALSE,S011,4
+A0099,api-0099,API Endpoint,Production,TRUE,S011,3
+A0100,storage-0100,Storage Bucket,Production,FALSE,S011,4
+A0101,load-0101,Load Balancer,Production,TRUE,S012,5
+A0102,api-0102,API Endpoint,Production,TRUE,S012,3
+A0103,api-0103,API Endpoint,Production,TRUE,S012,4
+A0104,container-0104,Container Image,Production,FALSE,S012,5
+A0105,api-0105,API Endpoint,Production,FALSE,S012,4
+A0106,storage-0106,Storage Bucket,Production,FALSE,S012,5
+A0107,virtual-0107,Virtual Machine,Production,FALSE,S012,4
+A0108,api-0108,API Endpoint,Production,FALSE,S013,4
+A0109,database-0109,Database,Production,FALSE,S013,5
+A0110,container-0110,Container Image,Production,FALSE,S013,4
+A0111,storage-0111,Storage Bucket,Production,TRUE,S013,4
+A0112,virtual-0112,Virtual Machine,Production,FALSE,S013,5
+A0113,api-0113,API Endpoint,Staging,TRUE,S013,5
+A0114,container-0114,Container Image,Production,FALSE,S013,5
+A0115,api-0115,API Endpoint,Production,TRUE,S013,5
+A0116,load-0116,Load Balancer,Production,TRUE,S013,5
+A0117,database-0117,Database,Staging,FALSE,S013,4
+A0118,container-0118,Container Image,Production,FALSE,S013,5
+A0119,api-0119,API Endpoint,Production,TRUE,S013,5
+A0120,database-0120,Database,Production,FALSE,S014,4
+A0121,container-0121,Container Image,Production,FALSE,S014,4
+A0122,load-0122,Load Balancer,Production,FALSE,S014,4
+A0123,container-0123,Container Image,Production,FALSE,S014,3
+A0124,database-0124,Database,Production,FALSE,S014,4
+A0125,database-0125,Database,Production,FALSE,S014,5
+A0126,database-0126,Database,Production,TRUE,S014,3
+A0127,database-0127,Database,Production,FALSE,S014,4
+A0128,database-0128,Database,Staging,TRUE,S014,5
+A0129,virtual-0129,Virtual Machine,Staging,FALSE,S014,4
+A0130,load-0130,Load Balancer,Production,TRUE,S015,5
+A0131,storage-0131,Storage Bucket,Production,FALSE,S015,5
+A0132,storage-0132,Storage Bucket,Staging,FALSE,S015,5
+A0133,api-0133,API Endpoint,Production,TRUE,S015,5
+A0134,load-0134,Load Balancer,Staging,TRUE,S015,5
+A0135,container-0135,Container Image,Production,FALSE,S015,5
+A0136,load-0136,Load Balancer,Production,TRUE,S015,5
+A0137,load-0137,Load Balancer,Production,FALSE,S015,5
+A0138,virtual-0138,Virtual Machine,Production,FALSE,S015,5
+A0139,database-0139,Database,Staging,FALSE,S015,5
+A0140,container-0140,Container Image,Production,FALSE,S016,3
+A0141,database-0141,Database,Production,FALSE,S016,5
+A0142,storage-0142,Storage Bucket,Production,FALSE,S016,3
+A0143,storage-0143,Storage Bucket,Production,TRUE,S016,3
+A0144,load-0144,Load Balancer,Production,FALSE,S016,4
+A0145,virtual-0145,Virtual Machine,Staging,FALSE,S016,4
+A0146,database-0146,Database,Production,TRUE,S016,5
+A0147,database-0147,Database,Staging,FALSE,S016,5
+A0148,storage-0148,Storage Bucket,Production,FALSE,S016,5
+A0149,storage-0149,Storage Bucket,Production,FALSE,S017,4
+A0150,database-0150,Database,Production,FALSE,S017,5
+A0151,virtual-0151,Virtual Machine,Production,FALSE,S017,5
+A0152,api-0152,API Endpoint,Production,TRUE,S017,5
+A0153,container-0153,Container Image,Production,FALSE,S017,5
+A0154,storage-0154,Storage Bucket,Production,FALSE,S017,5
+A0155,api-0155,API Endpoint,Staging,TRUE,S017,5
+A0156,storage-0156,Storage Bucket,Production,FALSE,S017,5
+A0157,container-0157,Container Image,Production,TRUE,S018,5
+A0158,container-0158,Container Image,Production,FALSE,S018,4
+A0159,container-0159,Container Image,Production,FALSE,S018,5
+A0160,storage-0160,Storage Bucket,Staging,FALSE,S018,4
+A0161,storage-0161,Storage Bucket,Staging,FALSE,S018,5
+A0162,virtual-0162,Virtual Machine,Production,FALSE,S018,5
+A0163,container-0163,Container Image,Production,FALSE,S018,4
+A0164,virtual-0164,Virtual Machine,Production,FALSE,S018,5
+A0165,storage-0165,Storage Bucket,Staging,FALSE,S019,4
+A0166,container-0166,Container Image,Production,FALSE,S019,5
+A0167,virtual-0167,Virtual Machine,Production,TRUE,S019,4
+A0168,virtual-0168,Virtual Machine,Production,FALSE,S019,4
+A0169,storage-0169,Storage Bucket,Production,FALSE,S019,5
+A0170,storage-0170,Storage Bucket,Production,FALSE,S019,3
+A0171,api-0171,API Endpoint,Production,TRUE,S019,4
+A0172,virtual-0172,Virtual Machine,Staging,FALSE,S019,5
+A0173,api-0173,API Endpoint,Staging,TRUE,S019,3
+A0174,database-0174,Database,Production,FALSE,S019,4
+A0175,load-0175,Load Balancer,Staging,TRUE,S020,5
+A0176,api-0176,API Endpoint,Production,TRUE,S020,5
+A0177,api-0177,API Endpoint,Production,FALSE,S020,4
+A0178,api-0178,API Endpoint,Production,TRUE,S020,3
+A0179,database-0179,Database,Production,FALSE,S020,4
+A0180,container-0180,Container Image,Production,FALSE,S020,5
+A0181,virtual-0181,Virtual Machine,Production,FALSE,S020,4
+A0182,storage-0182,Storage Bucket,Production,FALSE,S020,5
+A0183,storage-0183,Storage Bucket,Production,FALSE,S020,5
+A0184,api-0184,API Endpoint,Production,TRUE,S020,4
+A0185,load-0185,Load Balancer,Production,TRUE,S021,3
+A0186,load-0186,Load Balancer,Production,TRUE,S021,4
+A0187,load-0187,Load Balancer,Production,TRUE,S021,3
+A0188,container-0188,Container Image,Production,FALSE,S021,3
+A0189,storage-0189,Storage Bucket,Staging,FALSE,S021,3
+A0190,storage-0190,Storage Bucket,Production,FALSE,S021,3
+A0191,virtual-0191,Virtual Machine,Production,TRUE,S021,4
+A0192,database-0192,Database,Production,FALSE,S022,3
+A0193,storage-0193,Storage Bucket,Production,TRUE,S022,4
+A0194,database-0194,Database,Production,FALSE,S022,3
+A0195,api-0195,API Endpoint,Production,TRUE,S022,3
+A0196,load-0196,Load Balancer,Production,FALSE,S022,4
+A0197,database-0197,Database,Production,FALSE,S022,3
+A0198,container-0198,Container Image,Staging,FALSE,S023,5
+A0199,api-0199,API Endpoint,Production,TRUE,S023,5
+A0200,container-0200,Container Image,Production,FALSE,S023,5
+A0201,virtual-0201,Virtual Machine,Production,FALSE,S023,4
+A0202,container-0202,Container Image,Production,FALSE,S023,5
+A0203,database-0203,Database,Production,FALSE,S023,4
+A0204,api-0204,API Endpoint,Staging,FALSE,S023,4
+A0205,api-0205,API Endpoint,Production,TRUE,S023,5
+A0206,load-0206,Load Balancer,Production,TRUE,S023,4
+A0207,api-0207,API Endpoint,Production,FALSE,S023,4
+A0208,virtual-0208,Virtual Machine,Staging,FALSE,S023,5
+A0209,database-0209,Database,Production,FALSE,S024,4
+A0210,api-0210,API Endpoint,Staging,TRUE,S024,4
+A0211,load-0211,Load Balancer,Staging,TRUE,S024,3
+A0212,virtual-0212,Virtual Machine,Production,FALSE,S024,3
+A0213,load-0213,Load Balancer,Production,TRUE,S024,3
+A0214,load-0214,Load Balancer,Production,TRUE,S024,3
+A0215,storage-0215,Storage Bucket,Production,FALSE,S024,3
+A0216,load-0216,Load Balancer,Production,TRUE,S024,3
+A0217,api-0217,API Endpoint,Production,FALSE,S024,4
+A0218,storage-0218,Storage Bucket,Production,FALSE,S024,3

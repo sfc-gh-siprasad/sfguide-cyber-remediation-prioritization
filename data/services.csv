@@ -1,0 +1,25 @@
+service_id,service_name,tier,owner_team_id
+S001,Online Banking Portal,1,T02
+S002,Mobile Banking App,1,T02
+S003,Core Ledger,1,T01
+S004,Account Opening,2,T02
+S005,Branch Teller Platform,2,T01
+S006,Real-Time Payments Hub,1,T03
+S007,Wire Transfer Gateway,1,T03
+S008,ACH Processing,2,T03
+S009,Card Authorization,1,T04
+S010,Card Dispute Portal,3,T04
+S011,Advisor Workstation,2,T05
+S012,Client Portfolio Portal,2,T05
+S013,Trade Order Router,1,T05
+S014,Commercial Lending Origination,2,T06
+S015,Treasury Management Portal,1,T06
+S016,Trade Finance Platform,2,T06
+S017,Identity Provider,1,T07
+S018,API Gateway,1,T07
+S019,Container Platform,2,T07
+S020,Enterprise Data Platform,2,T08
+S021,Reporting and BI,3,T08
+S022,Customer Notification Service,3,T02
+S023,Fraud Decision Service,1,T04
+S024,Document Management,3,T08
